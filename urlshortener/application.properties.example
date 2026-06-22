@@ -1,0 +1,12 @@
+spring.datasource.url=jdbc:postgresql://localhost:5432/urlshortener?sslmode=disable
+spring.datasource.username=postgres
+spring.datasource.password=YOUR_PASSWORD_HERE
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.open-in-view=false
+
+spring.data.redis.host=127.0.0.1
+spring.data.redis.port=6379
+
+jwt.secret=YOUR_SECRET_KEY_HERE
+jwt.expiration=86400000
